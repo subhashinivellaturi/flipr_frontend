@@ -1,0 +1,35 @@
+.clients-section {
+  background-color: white;
+}
+
+.client-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+}
+
+.client-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+}
+
+.client-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border: 3px solid #667eea;
+}
+
+.client-designation {
+  font-weight: 600;
+}
+
+.client-card .card-body {
+  padding: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .client-image {
+    width: 100px;
+    height: 100px;
+  }
+}
